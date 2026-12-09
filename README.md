@@ -2,6 +2,9 @@
 
 Web 前端期末考核作品 —— 弘扬中国传统文化主题，古典诗词赏析方向。
 
+- **GitHub 仓库**：https://github.com/ZLFjpg/zlf-poetry
+- **GitHub Pages 在线演示**：https://zlfjpg.github.io/zlf-poetry/
+
 ## 站点结构
 
 ```
