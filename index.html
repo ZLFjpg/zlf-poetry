@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>诗韵华章 · 古典诗词赏析</title>
+<meta name="description" content="弘扬中国传统文化——古典诗词赏析网站，品读唐诗宋词元曲，感受千年诗意。">
+<link rel="stylesheet" href="css/zlf01.css">
+</head>
+<body>
+
+<!-- 页头导航 -->
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">诗</span>诗韵华章</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开菜单">☰</button>
+    <nav>
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html" class="active">首页</a></li>
+        <li><a href="zlf02.html">诗词列表</a></li>
+        <li><a href="zlf03.html">详情赏析</a></li>
+        <li><a href="zlf04.html">AI 助手</a></li>
+        <li><a href="zlf05.html">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Banner -->
+<section class="banner">
+  <img src="images/zlf03.png" alt="竹叶点缀" class="bamboo-deco left">
+  <img src="images/zlf03.png" alt="竹叶点缀" class="bamboo-deco right">
+  <div class="wrap banner-inner">
+    <h1 class="animate-up">诗韵华章</h1>
+    <p class="animate-up delay-1">腹有诗书气自华 · 一纸墨香越千年</p>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- 推荐诗词 -->
+  <section>
+    <h2 class="section-title reveal">推荐诗词</h2>
+    <div class="poem-grid">
+      <article class="card reveal">
+        <span class="seal">唐诗</span>
+        <h3>静夜思</h3>
+        <p class="meta">[唐] 李白</p>
+        <p>床前明月光，疑是地上霜。举头望明月，低头思故乡。</p>
+        <p style="margin-top:.8rem"><a href="zlf03.html" style="color:#8c5a3c;border-bottom:1px dashed #8c5a3c">阅读赏析 →</a></p>
+      </article>
+      <article class="card reveal delay-1">
+        <span class="seal">宋词</span>
+        <h3>水调歌头</h3>
+        <p class="meta">[宋] 苏轼</p>
+        <p>明月几时有？把酒问青天。不知天上宫阙，今夕是何年。</p>
+        <p style="margin-top:.8rem"><a href="zlf03.html" style="color:#8c5a3c;border-bottom:1px dashed #8c5a3c">阅读赏析 →</a></p>
+      </article>
+      <article class="card reveal delay-2">
+        <span class="seal">元曲</span>
+        <h3>天净沙·秋思</h3>
+        <p class="meta">[元] 马致远</p>
+        <p>枯藤老树昏鸦，小桥流水人家，古道西风瘦马。夕阳西下，断肠人在天涯。</p>
+        <p style="margin-top:.8rem"><a href="zlf03.html" style="color:#8c5a3c;border-bottom:1px dashed #8c5a3c">阅读赏析 →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 诗词分类（列表展示） -->
+  <section>
+    <h2 class="section-title reveal">诗词分类</h2>
+    <ul class="poem-grid" style="margin-bottom:2rem">
+      <li class="card reveal"><h3>唐诗</h3><p>大唐风骨，气象万千。从李白的飘逸到杜甫的沉郁，诗坛群星璀璨。</p><p style="margin-top:.8rem"><a href="zlf02.html" style="color:#8c5a3c">浏览唐诗 →</a></p></li>
+      <li class="card reveal delay-1"><h3>宋词</h3><p>宋词婉约与豪放并存，长短句间尽显词人情思，一唱三叹。</p><p style="margin-top:.8rem"><a href="zlf02.html" style="color:#8c5a3c">浏览宋词 →</a></p></li>
+      <li class="card reveal delay-2"><h3>元曲</h3><p>元曲直白生动，融市井气息于曲牌之中，别有一番天地。</p><p style="margin-top:.8rem"><a href="zlf02.html" style="color:#8c5a3c">浏览元曲 →</a></p></li>
+    </ul>
+  </section>
+
+  <!-- 佳句展示 + 音频 -->
+  <section>
+    <h2 class="section-title reveal">佳句展示</h2>
+    <table class="profile-table reveal" style="max-width:900px">
+      <tr><th>意象</th><th>佳句</th><th>出处</th></tr>
+      <tr><td>明月</td><td class="kai">举头望明月，低头思故乡</td><td>李白《静夜思》</td></tr>
+      <tr><td>春光</td><td class="kai">春眠不觉晓，处处闻啼鸟</td><td>孟浩然《春晓》</td></tr>
+      <tr><td>离情</td><td class="kai">但愿人长久，千里共婵娟</td><td>苏轼《水调歌头》</td></tr>
+    </table>
+    <p style="text-align:center;margin-top:1.6rem">
+      <audio controls src="audio/zlf01.mp3" style="width:min(420px,90%)">您的浏览器不支持音频播放</audio>
+      <br><small style="color:#8c5a3c">♫ 点击聆听古韵配乐</small>
+    </p>
+  </section>
+
+</main>
+
+<!-- 回到顶部 -->
+<button id="backTop" style="display:none;position:fixed;right:22px;bottom:26px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #8c5a3c;background:#f5f1e8;color:#8c5a3c;font-size:1.2rem;cursor:pointer" aria-label="回到顶部">↑</button>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>诗韵华章</h4>
+      <p>弘扬中国传统文化，品读古典诗词，传承千年文脉。</p>
+    </div>
+    <div>
+      <h4>制作人员</h4>
+      <p>赵淋福<br>制作工具：WorkBuddy</p>
+    </div>
+    <div>
+      <h4>联系方式</h4>
+      <p>电话：18095006428<br><a href="mailto:3049463779@qq.com">3049463779@qq.com</a></p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <p><a href="zlf02.html">诗词列表</a> · <a href="zlf04.html">AI 助手</a><br><a href="zlf05.html">关于我们</a></p>
+    </div>
+  </div>
+  <div class="wrap copyright">© 2026 诗韵华章 · 赵淋福 版权所有　|　本站为 Web 前端期末考核作品，素材原创，请勿商用</div>
+</footer>
+
+<script src="js/zlf01.js"></script>
+</body>
+</html>

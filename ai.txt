@@ -1,0 +1,86 @@
+========================================
+诗韵华章 · 古典诗词赏析网站
+AI 提示词记录文件 ai.txt
+制作人：赵淋福
+制作工具：WorkBuddy
+========================================
+
+【说明】
+本文件记录网站制作过程中使用的全部 AI 提示词（Prompt），
+包括图片素材生成、页面设计、代码实现等各环节。
+
+----------------------------------------
+一、图片素材生成提示词
+----------------------------------------
+
+1) 宣纸肌理背景（images/zlf01.png）：
+"Traditional Chinese xuan rice paper texture background, warm off-white
+cream color, subtle natural fiber grain, no text, seamless web background"
+
+2) 淡墨山水暗纹（images/zlf02.png）：
+"Traditional Chinese ink wash landscape painting, distant misty mountains
+in pale grey-green ink, soft fading gradients, lots of empty white space,
+minimalist shanshui style, low contrast, no text, horizontal composition,
+delicate brushstrokes, atmospheric haze"
+
+3) 竹叶点缀（images/zlf03.png）：
+"Minimalist Chinese ink wash painting of a single bamboo sprig with a few
+slender leaves, dark ink green, elegant brushwork, transparent background,
+no text, traditional guohua style, isolated botanical illustration"
+
+4) 淡梅花暗纹（images/zlf04.png）：
+"Ink wash painting of plum blossoms on a branch, pale pink flowers, dark
+branches, Chinese traditional style, no text"
+
+----------------------------------------
+二、网站整体设计提示词
+----------------------------------------
+
+"请根据考核文档制作一个弘扬中国传统文化的古典诗词赏析网站，
+一共五个页面：首页、诗词列表页、诗词详情赏析页、AI诗词助手对话页、
+关于我们页。统一采用宣纸肌理背景，低饱和墨青、米白、赭石配色，
+淡墨山水暗纹，大量留白，简约清雅，无繁杂装饰，响应式页面，柔和光影。
+首页带书法标题、水墨细线条导航，分区摆放推荐诗词、诗词分类、佳句展示，
+少量竹叶点缀；诗词列表页使用带浅云纹的卡片展示诗词条目，按唐诗、宋词、
+元曲划分，搭配回纹细边框；诗词详情赏析页大面积留白，搭配淡墨远山，
+居中以书法字体呈现诗词原文，下方依次排布注释、译文、主旨赏析，
+用细墨线分隔内容；AI诗词助手对话页面宣纸底色配淡梅花暗纹，圆角对话气泡，
+水墨边框输入框；关于我们页面带淡流水墨痕，底部放置简约中式纹样。
+不使用第三方前端框架。"
+
+----------------------------------------
+三、代码实现提示词
+----------------------------------------
+
+1) 样式表：
+"编写统一 CSS 样式表，实现宣纸肌理背景、低饱和墨青米白赭石配色、
+水墨细线条导航、卡片布局、hover 交互效果、响应式设计、淡入动画，
+使用 CSS 选择器、盒子模型、浮动与弹性布局、背景样式、边框等技术点。"
+
+2) 交互脚本：
+"使用原生 JavaScript 实现移动端导航展开、诗词分类筛选、
+收藏功能（localStorage）、AI 助手对话（本地规则应答）、
+回到顶部、IntersectionObserver 入场动画，不使用任何框架。"
+
+3) 页面结构：
+"每个页面使用 Div+CSS 布局，包含导航栏、图文展示区域、卡片布局，
+页面底部有版权声明、制作人员介绍、联系方式。
+站点根目录包含 index.html（首页）和 zlf01~zlf05 命名页面，
+以及 images、css、audio、video 等子文件夹。"
+
+----------------------------------------
+四、媒体文件生成提示词
+----------------------------------------
+
+1) 背景音乐（audio/zlf01.mp3）：
+"生成 30 秒古琴风格的柔和背景音乐，使用五声音阶（宫商角徵羽），
+基频加泛音，淡入淡出，宁静清雅。"
+
+2) 演示视频（video/zlf01.mp4）：
+"将宣纸、山水、竹叶、梅花四张图片各展示 3 秒，
+添加淡入淡出转场，合成 12 秒演示视频，960x600 分辨率，
+文件大小控制在 10MB 以内。"
+
+========================================
+以上为全部提示词记录。
+========================================

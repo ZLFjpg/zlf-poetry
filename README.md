@@ -1,0 +1,43 @@
+# 诗韵华章 · 古典诗词赏析网站
+
+Web 前端期末考核作品 —— 弘扬中国传统文化主题，古典诗词赏析方向。
+
+## 站点结构
+
+```
+zlf-poetry/
+├── index.html          # 首页入口（内容与 zlf01.html 相同）
+├── zlf01.html          # 首页
+├── zlf02.html          # 诗词列表页
+├── zlf03.html          # 详情赏析页
+├── zlf04.html          # AI 诗词助手对话页
+├── zlf05.html          # 关于我们页
+├── ai.txt              # 全部 AI 提示词记录
+├── css/
+│   └── zlf01.css       # 统一样式表
+├── js/
+│   └── zlf01.js        # 原生 JavaScript 交互
+├── images/
+│   ├── zlf01.png       # 宣纸肌理背景
+│   ├── zlf02.png       # 淡墨山水暗纹
+│   ├── zlf03.png       # 竹叶点缀
+│   └── zlf04.png       # 淡梅花暗纹
+├── audio/
+│   └── zlf01.mp3       # 古琴风格背景音乐
+└── video/
+    └── zlf01.mp4       # 项目演示视频（12 秒，1.48MB）
+```
+
+## 技术说明
+
+- 纯 HTML5 + CSS3 + 原生 JavaScript，不使用任何第三方前端框架
+- 使用 CSS 选择器、盒子模型、Flex/Grid 布局、背景样式、边框、hover 交互
+- 包含表格、无序/有序列表、表单控件、音频、视频、CSS 动画
+- 响应式设计，适配移动端与桌面端
+- 文件按 zlf01、zlf02… 顺序命名，首页保留 index.html 作为 GitHub Pages 入口
+
+## 制作信息
+
+- 制作人：赵淋福
+- 制作工具：WorkBuddy
+- 联系方式：18095006428 / 3049463779@qq.com

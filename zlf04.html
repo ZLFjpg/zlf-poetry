@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 诗词助手 · 诗韵华章</title>
+<link rel="stylesheet" href="css/zlf01.css">
+</head>
+<body class="chat-page">
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">诗</span>诗韵华章</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开菜单">☰</button>
+    <nav>
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="zlf02.html">诗词列表</a></li>
+        <li><a href="zlf03.html">详情赏析</a></li>
+        <li><a href="zlf04.html" class="active">AI 助手</a></li>
+        <li><a href="zlf05.html">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1 class="section-title">AI 诗词助手</h1>
+  <p style="text-align:center;color:#5c6b66;margin-bottom:1.6rem">宣纸为笺，墨痕为答 —— 与智能助手谈诗论词、对句解析</p>
+
+  <div class="chat-box">
+    <div class="quick-ask">
+      <button data-q="你好">✦ 打个招呼</button>
+      <button data-q="请赏析《静夜思》">✦ 赏析诗词</button>
+      <button data-q="对诗">✦ 与我唱和</button>
+      <button data-q="苏轼">✦ 认识苏轼</button>
+    </div>
+    <div class="chat-log" id="chatLog" aria-live="polite"></div>
+    <form class="chat-form" id="chatForm">
+      <input type="text" id="chatInput" placeholder="输入你的诗词问题，如：赏析《静夜思》" autocomplete="off" aria-label="输入问题">
+      <button type="submit">发送</button>
+    </form>
+  </div>
+
+  <p style="text-align:center;color:#8c5a3c;font-size:.85rem;margin-top:1rem">* 本助手基于本地规则应答，展示前端交互效果，无需联网或第三方服务。</p>
+</main>
+
+<button id="backTop" style="display:none;position:fixed;right:22px;bottom:26px;z-index:99;width:44px;height:44px;border-radius:50%;border:1px solid #8c5a3c;background:#f5f1e8;color:#8c5a3c;font-size:1.2rem;cursor:pointer" aria-label="回到顶部">↑</button>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div><h4>诗韵华章</h4><p>弘扬中国传统文化，品读古典诗词，传承千年文脉。</p></div>
+    <div><h4>制作人员</h4><p>赵淋福<br>制作工具：WorkBuddy</p></div>
+    <div><h4>联系方式</h4><p>电话：18095006428<br><a href="mailto:3049463779@qq.com">3049463779@qq.com</a></p></div>
+    <div><h4>快速导航</h4><p><a href="index.html">首页</a> · <a href="zlf02.html">诗词列表</a><br><a href="zlf05.html">关于我们</a></p></div>
+  </div>
+  <div class="wrap copyright">© 2026 诗韵华章 · 赵淋福 版权所有　|　本站为 Web 前端期末考核作品，素材原创，请勿商用</div>
+</footer>
+
+<script src="js/zlf01.js"></script>
+</body>
+</html>

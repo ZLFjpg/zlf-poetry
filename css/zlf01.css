@@ -1,0 +1,398 @@
+@charset "UTF-8";
+/* ============================================================
+   诗韵华章 · 古典诗词赏析网站
+   统一样式表 zlf01.css
+   配色：宣纸米白 / 低饱和墨青 / 赭石
+   ============================================================ */
+
+/* ---------- 1. 基础重置 ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Songti SC", "SimSun", "STSong", serif;
+  color: #2f403d;
+  background-color: #f5f1e8;
+  background-image: url("../images/zlf01.png");
+  background-size: 420px;
+  background-repeat: repeat;
+  line-height: 1.8;
+  letter-spacing: .04em;
+  min-height: 100vh;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+table { border-collapse: collapse; width: 100%; }
+
+/* ---------- 2. 通用工具类 ---------- */
+.wrap { width: min(1120px, 92%); margin: 0 auto; }
+.kai { font-family: "STKaiti", "KaiTi", "Kaiti SC", "楷体", serif; }
+.seal {
+  display: inline-block;
+  background: #a0522d;
+  color: #f9f6ef;
+  font-family: "STKaiti", "KaiTi", serif;
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-size: .85em;
+  letter-spacing: .1em;
+}
+.section-title {
+  text-align: center;
+  font-family: "STKaiti", "KaiTi", "楷体", serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: #25403c;
+  margin: 2.6rem 0 1.6rem;
+  position: relative;
+  letter-spacing: .2em;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: #8c5a3c;
+  margin: .8rem auto 0;
+}
+
+/* ---------- 3. 页头 / 导航 ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(245, 241, 232, .92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(47, 79, 75, .18);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+  gap: 1rem;
+}
+.logo {
+  font-family: "STKaiti", "KaiTi", "楷体", serif;
+  font-size: 1.5rem;
+  color: #25403c;
+  letter-spacing: .18em;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+.logo-mark {
+  width: 34px; height: 34px;
+  border: 1px solid #a0522d;
+  color: #a0522d;
+  display: grid; place-items: center;
+  font-size: 1.1rem;
+  border-radius: 2px;
+}
+.nav-list { display: flex; gap: clamp(1rem, 3vw, 2.4rem); flex-wrap: wrap; }
+.nav-list a {
+  font-family: "STKaiti", "KaiTi", serif;
+  font-size: 1.05rem;
+  padding: .35rem 0;
+  position: relative;
+  color: #3f5450;
+  transition: color .3s;
+}
+.nav-list a::after {
+  content: "";
+  position: absolute;
+  left: 50%; bottom: 0;
+  width: 0; height: 1px;
+  background: #a0522d;
+  transform: translateX(-50%);
+  transition: width .3s;
+}
+.nav-list a:hover, .nav-list a.active { color: #a0522d; }
+.nav-list a:hover::after, .nav-list a.active::after { width: 100%; }
+.menu-btn {
+  display: none;
+  background: none; border: 1px solid rgba(47,79,75,.4);
+  color: #25403c; font-size: 1.4rem;
+  padding: .2rem .7rem; border-radius: 2px; cursor: pointer;
+}
+
+/* ---------- 4. Banner（水墨细线条） ---------- */
+.banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(245,241,232,.2), rgba(245,241,232,.75)),
+              url("../images/zlf02.png") center/cover no-repeat;
+  border-bottom: 1px solid rgba(47,79,75,.15);
+}
+.banner::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(255,255,255,.7), transparent 55%);
+}
+.banner-inner {
+  position: relative;
+  text-align: center;
+  padding: clamp(3.5rem, 9vw, 6.5rem) 1rem;
+}
+.banner h1 {
+  font-family: "STKaiti", "KaiTi", "楷体", serif;
+  font-size: clamp(2.6rem, 8vw, 5rem);
+  letter-spacing: .3em;
+  color: #203a36;
+  font-weight: 400;
+  text-shadow: 0 2px 12px rgba(245,241,232,.9);
+}
+.banner p {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: #5c6b66;
+  letter-spacing: .35em;
+}
+.bamboo-deco {
+  position: absolute;
+  width: clamp(120px, 20vw, 260px);
+  opacity: .5;
+  pointer-events: none;
+}
+.bamboo-deco.left { left: -20px; bottom: -20px; transform: rotate(-8deg); }
+.bamboo-deco.right { right: -20px; top: -10px; transform: rotate(170deg); }
+
+/* ---------- 5. 首页分区 ---------- */
+.poem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.6rem;
+  margin-bottom: 2rem;
+}
+.card {
+  background: rgba(255, 253, 248, .72);
+  border: 1px solid rgba(47,79,75,.2);
+  border-radius: 2px;
+  padding: 1.6rem;
+  position: relative;
+  transition: transform .35s, box-shadow .35s, border-color .35s;
+  overflow: hidden;
+}
+.card::before {
+  content: "";
+  position: absolute; inset: 5px;
+  border: 1px solid rgba(140,90,60,.25);
+  pointer-events: none;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(37,64,60,.12);
+  border-color: rgba(160,82,45,.55);
+}
+.card h3 {
+  font-family: "STKaiti", "KaiTi", serif;
+  font-size: 1.4rem;
+  color: #25403c;
+  margin-bottom: .4rem;
+}
+.card .meta { font-size: .85rem; color: #8c5a3c; margin-bottom: .8rem; }
+.card p { font-size: .98rem; color: #4a5a55; }
+
+/* 云纹卡片（列表页） */
+.cloud-card {
+  background: rgba(255,253,248,.78);
+  border: 1px solid rgba(47,79,75,.22);
+  padding: 1.5rem 1.6rem;
+  position: relative;
+  transition: box-shadow .3s, transform .3s;
+}
+.cloud-card::after {
+  content: "";
+  position: absolute; right: 12px; bottom: 10px;
+  width: 46px; height: 18px;
+  background: url("../images/zlf02.png") center/cover;
+  opacity: .18;
+}
+.cloud-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(37,64,60,.1); }
+.cloud-card h3 { font-family: "STKaiti", "KaiTi", serif; font-size: 1.35rem; color: #25403c; }
+.cloud-card .tag {
+  display: inline-block; font-size: .78rem;
+  color: #f9f6ef; background: #5c7670;
+  padding: .1rem .6rem; margin-left: .5rem; border-radius: 2px;
+  vertical-align: middle;
+}
+
+.category-tabs {
+  display: flex; gap: .8rem; justify-content: center;
+  flex-wrap: wrap; margin: 1.5rem 0 2rem;
+}
+.category-tabs button {
+  font-family: "STKaiti", "KaiTi", serif;
+  font-size: 1.05rem;
+  padding: .5rem 1.6rem;
+  background: transparent;
+  border: 1px solid rgba(47,79,75,.35);
+  color: #3f5450;
+  cursor: pointer;
+  transition: all .3s;
+  border-radius: 2px;
+}
+.category-tabs button:hover, .category-tabs button.active {
+  background: #2f4f4b; color: #f5f1e8; border-color: #2f4f4b;
+}
+
+/* ---------- 6. 详情页 ---------- */
+.detail-poem {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(180deg, transparent, rgba(255,255,255,.5), transparent);
+  position: relative;
+}
+.detail-poem .verse {
+  font-family: "STKaiti", "KaiTi", "楷体", serif;
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  line-height: 2.2;
+  color: #1f3834;
+  letter-spacing: .2em;
+  max-width: 720px;
+  margin: 1.6rem auto;
+}
+.detail-section {
+  max-width: 760px; margin: 0 auto 2.2rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(47,79,75,.22);
+}
+.detail-section h2 {
+  font-family: "STKaiti", "KaiTi", serif;
+  color: #8c5a3c; font-size: 1.3rem; margin-bottom: .8rem;
+}
+.detail-section p { color: #435650; text-align: justify; }
+
+/* ---------- 7. AI 对话页（淡梅花暗纹 + 气泡） ---------- */
+.chat-page {
+  background:
+    linear-gradient(rgba(245,241,232,.93), rgba(245,241,232,.93)),
+    url("../images/zlf04.png") right bottom / 280px no-repeat;
+}
+.chat-box {
+  max-width: 820px; margin: 0 auto;
+  background: rgba(255,253,248,.82);
+  border: 1px solid rgba(47,79,75,.25);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+.chat-log {
+  height: 380px; overflow-y: auto;
+  padding-right: .4rem; margin-bottom: 1.2rem;
+}
+.bubble-row { display: flex; margin-bottom: 1rem; }
+.bubble-row.mine { justify-content: flex-end; }
+.bubble {
+  max-width: 78%;
+  padding: .8rem 1.1rem;
+  border-radius: 14px;
+  background: #e8ece7;
+  border: 1px solid rgba(47,79,75,.2);
+  color: #2f403d;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.bubble-row.mine .bubble {
+  background: #5c7670; color: #f9f6ef;
+  border-color: #5c7670;
+}
+.chat-form { display: flex; gap: .7rem; }
+.chat-form input {
+  flex: 1;
+  padding: .8rem 1rem;
+  font-family: inherit; font-size: 1rem;
+  background: rgba(255,255,255,.7);
+  border: 1px solid rgba(47,79,75,.45);
+  border-radius: 20px;
+  color: #2f403d;
+  outline: none;
+}
+.chat-form input:focus { border-color: #a0522d; box-shadow: 0 0 0 2px rgba(160,82,45,.14); }
+.chat-form button {
+  padding: .7rem 1.6rem;
+  font-family: "STKaiti", "KaiTi", serif; font-size: 1.05rem;
+  background: #2f4f4b; color: #f5f1e8;
+  border: none; border-radius: 20px; cursor: pointer;
+  transition: background .3s;
+}
+.chat-form button:hover { background: #a0522d; }
+.quick-ask { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.quick-ask button {
+  font-size: .85rem; padding: .3rem .9rem;
+  background: transparent; border: 1px dashed rgba(140,90,60,.6);
+  color: #8c5a3c; cursor: pointer; border-radius: 14px;
+}
+.quick-ask button:hover { background: rgba(140,90,60,.1); }
+
+/* ---------- 8. 关于我们 ---------- */
+.about-page {
+  background:
+    linear-gradient(rgba(245,241,232,.94), rgba(245,241,232,.94)),
+    url("../images/zlf02.png") left top / 320px no-repeat;
+}
+.profile-table { max-width: 760px; margin: 1.5rem auto; }
+.profile-table th, .profile-table td {
+  border: 1px solid rgba(47,79,75,.25);
+  padding: .8rem 1rem;
+  text-align: left;
+}
+.profile-table th { background: rgba(47,79,75,.08); color: #25403c; width: 28%; }
+.pattern-footer-deco {
+  text-align: center; padding: 1.5rem 0 .5rem;
+  font-family: "STKaiti", "KaiTi", serif;
+  color: #8c5a3c; letter-spacing: .8em; opacity: .7;
+}
+
+/* ---------- 9. 页脚 ---------- */
+.site-footer {
+  margin-top: 3rem;
+  background: rgba(37,64,60,.94);
+  color: #dfe6e2;
+  padding: 2.2rem 0 1.2rem;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+.footer-grid h4 {
+  font-family: "STKaiti", "KaiTi", serif;
+  color: #e8d9c5; font-size: 1.2rem; margin-bottom: .8rem;
+}
+.footer-grid p, .footer-grid a { font-size: .92rem; color: #bed0c9; }
+.footer-grid a:hover { color: #e8d9c5; }
+.copyright {
+  border-top: 1px solid rgba(255,255,255,.15);
+  margin-top: 1.8rem; padding-top: 1rem;
+  text-align: center; font-size: .85rem; color: #9fb5ad;
+}
+
+/* ---------- 10. 动画 ---------- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-up { animation: fadeUp .8s ease both; }
+.delay-1 { animation-delay: .15s; }
+.delay-2 { animation-delay: .3s; }
+.delay-3 { animation-delay: .45s; }
+
+/* ---------- 11. 响应式 ---------- */
+@media (max-width: 760px) {
+  .menu-btn { display: block; }
+  .nav-list {
+    display: none;
+    position: absolute; top: 100%; left: 0; right: 0;
+    background: rgba(245,241,232,.98);
+    flex-direction: column;
+    padding: 1rem 5%;
+    border-bottom: 1px solid rgba(47,79,75,.2);
+    box-shadow: 0 8px 18px rgba(37,64,60,.08);
+  }
+  .nav-list.open { display: flex; }
+  .banner-inner { padding: 3rem 1rem; }
+  .chat-log { height: 320px; }
+  .profile-table th { width: 34%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
