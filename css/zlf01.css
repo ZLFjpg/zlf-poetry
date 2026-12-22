@@ -358,7 +358,7 @@ table { border-collapse: collapse; width: 100%; }
   font-family: "STKaiti", "KaiTi", serif;
   color: #e8d9c5; font-size: 1.2rem; margin-bottom: .8rem;
 }
-.footer-grid p, .footer-grid a { font-size: .92rem; color: #bed0c9; }
+.footer-grid p, .footer-grid a { font-size: .92rem; color: #bed0c9; line-height: 1.9; }
 .footer-grid a:hover { color: #e8d9c5; }
 .copyright {
   border-top: 1px solid rgba(255,255,255,.15);
