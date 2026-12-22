@@ -15,7 +15,8 @@ zlf-poetry/
 ├── zlf03.html          # 详情赏析页
 ├── zlf04.html          # AI 诗词助手对话页
 ├── zlf05.html          # 关于我们页
-├── ai.txt              # 全部 AI 提示词记录
+├── AI提示词.md         # AI 提示词说明文档（含核心总提示词与分环节提示词）
+├── ai.txt              # 制作过程全部 AI 提示词原始记录
 ├── css/
 │   └── zlf01.css       # 统一样式表
 ├── js/
